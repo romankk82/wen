@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>八字在线算命</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        input, select { margin: 5px 0; padding: 5px; width: 200px; }
+        button { padding: 10px 20px; margin-top: 10px; }
+        .result { margin-top: 20px; border-top: 1px solid #ccc; padding-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>八字在线算命</h1>
+    <label>出生日期（阳历）:</label><br>
+    <input type="date" id="birthDate"><br>
+    <label>出生时间:</label><br>
+    <input type="time" id="birthTime"><br>
+    <label>性别:</label><br>
+    <select id="gender">
+        <option value="男">男</option>
+        <option value="女">女</option>
+    </select><br>
+    <label>出生地点（城市）:</label><br>
+    <input type="text" id="birthPlace" placeholder="如：广州市"><br>
+    <button onclick="generateBaZi()">生成八字命盘</button>
+
+    <div class="result" id="result"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="bazi.js"></script>
+</body>
+</html>
